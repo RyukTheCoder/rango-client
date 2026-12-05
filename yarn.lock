@@ -11595,10 +11595,10 @@ eslint-config-prettier@^8.8.0:
   resolved "https://registry.yarnpkg.com/eslint-config-prettier/-/eslint-config-prettier-8.10.0.tgz#3a06a662130807e2502fc3ff8b4143d8a0658e11"
   integrity sha512-SM8AMJdeQqRYT9O9zguiruQZaN7+z+E4eAP9oiLNGKMtomwaB1E9dcgUD6ZAn/eQAb52USbvezbiljfZUhbJcg==
 
-eslint-config-rango@^0.0.1:
-  version "0.0.1"
-  resolved "https://registry.yarnpkg.com/eslint-config-rango/-/eslint-config-rango-0.0.1.tgz#eacccc978a9ebb77199f034659added78e81e812"
-  integrity sha512-xyoQaIXPLR1oA64/++V5MuSc+bWcUtXX8yuQ+zKVwz62PQrWCsWlaICMy0meIoYJuqg3kaVENYeI0GhxzxCRUA==
+eslint-config-rango@^0.1.0:
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/eslint-config-rango/-/eslint-config-rango-0.1.0.tgz#7a010bd293c12038248ddda667494f8a11d4948a"
+  integrity sha512-K3GoKrakSMcEhJAiIt1Vd62RLHNgOKr5TYTzxYyX70ZC5UrGQcmm38TxpEMlYir67SH+7GzvGTx5K1qOQFJ6cQ==
 
 eslint-import-resolver-node@^0.3.9:
   version "0.3.9"
